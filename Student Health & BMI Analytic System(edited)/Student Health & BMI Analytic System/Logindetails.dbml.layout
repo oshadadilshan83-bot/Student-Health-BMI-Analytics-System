@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="Logindetails">
+  <DataContextMoniker Name="/LogindetailsDataContext" />
+  <nestedChildShapes>
+    <classShape Id="5f318138-0966-46af-84b9-de56283b6394" absoluteBounds="1, 0.625, 2, 1.3862939453125">
+      <DataClassMoniker Name="/LogindetailsDataContext/Login" />
+      <nestedChildShapes>
+        <elementListCompartment Id="de525962-97ca-4fbc-a08b-0ed00f12ecda" absoluteBounds="1.0150000000000001, 1.085, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="01c3da39-e5a1-4a46-8501-27071e387f38" absoluteBounds="4.5, 1.125, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/LogindetailsDataContext/BMI_Detail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="ffda5288-34dc-4585-8120-7d567390d5eb" absoluteBounds="4.515, 1.585, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
